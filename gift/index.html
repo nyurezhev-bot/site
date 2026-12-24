@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Никита Юрежев · обо мне · сертификат на тренировки</title>
+<meta name="description" content="Вам подарили сертификат на тренировки с Никитой Юрежевым. Кто я, чему учился, результаты ребят и что будет на первой тренировке.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="nik.youre">
+<meta property="og:title" content="Никита Юрежев · обо мне">
+<meta property="og:description" content="Кто будет вас тренировать по сертификату и что будет на первой тренировке.">
+<meta property="og:url" content="https://nikyoure.ru/gift">
+<meta property="og:image" content="https://nikyoure.ru/gift/img/hero.jpg">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27 fill=%27%23ff6a00%27/%3E%3C/svg%3E">
+<style>
+:root{--bg:#fff;--panel:#f6f6f7;--ink:#0a0a0b;--soft:#b3b3ba;--muted:#6b6b74;--line:#e8e8ec;--accent:#ff6a00;--accent-soft:#fff2e8;--accent-line:#ffd2b0;
+--mono:"JetBrains Mono",ui-monospace,monospace;--sans:"Geologica",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--wrap:1080px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+strong{font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:500;border-radius:16px;transition:transform .15s ease,background .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-a{background:var(--accent);color:var(--ink);box-shadow:0 8px 28px -10px rgba(255,106,0,.7)}
+.btn-a:hover{background:#ff7a1a}
+.btn-o{border:1px solid var(--line);background:#fff}
+.btn-o:hover{border-color:var(--ink)}
+.btn-lg{font-size:17px;padding:17px 30px}
+.btn-sm{font-size:14px;padding:10px 16px;border-radius:12px}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* шапка — как на главной */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:min(860px,calc(100% - 32px));display:flex;align-items:center;gap:28px;padding:10px 12px 10px 24px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:20px;letter-spacing:-.04em}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:400;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.nav .btn-sm{margin-left:4px}
+
+/* первый экран */
+.hero{padding:132px 0 0}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.kick{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.kick b{color:var(--accent);font-weight:500}
+h1{font-weight:700;font-size:clamp(38px,5.2vw,68px);line-height:1.03;letter-spacing:-.05em;margin-top:18px}
+h1 em{font-style:normal;color:var(--soft)}
+.hero-sub{max-width:520px;margin-top:24px;font-size:19px;color:var(--muted)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.ph{position:relative;border-radius:28px;overflow:hidden;background:var(--panel);aspect-ratio:3/4}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:500}
+.hero .ph{max-width:440px;margin-left:auto}
+
+/* разделы */
+.sec{padding:120px 0 0}
+.h2{font-weight:700;font-size:clamp(32px,3.8vw,50px);line-height:1.05;letter-spacing:-.045em;max-width:760px}
+.h2 em{font-style:normal;color:var(--soft)}
+.lead{font-size:18px;color:var(--muted);max-width:620px;margin-top:16px}
+.lead strong,.story strong{color:var(--ink)}
+
+/* кто я */
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start;margin-top:44px}
+.story{font-size:18px}
+.story p{margin-top:16px}
+.story p:first-child{margin-top:0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
+.fact{border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px}
+.fact b{display:block;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.fact span{display:block;font-size:14px;color:var(--muted);margin-top:8px;line-height:1.35}
+.pos{margin-top:48px;border:2px solid var(--accent);border-radius:26px;padding:30px 30px 28px;box-shadow:0 40px 80px -50px rgba(255,106,0,.55);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.pos h3{font-weight:700;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.04em;line-height:1.1}
+.pos h3 em{font-style:normal;color:var(--accent)}
+.pos p{color:var(--muted);margin-top:12px;font-size:16.5px}
+.checks{list-style:none;display:flex;flex-direction:column;gap:12px}
+.checks li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:16px;line-height:1.45}
+.checks li::before{content:"";width:20px;height:20px;border-radius:7px;background:var(--accent-soft);margin-top:2px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23ff6a00' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.who{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.who .ph{aspect-ratio:1/1;max-width:460px}
+.who h3{font-weight:600;font-size:22px;letter-spacing:-.02em}
+.who p{margin-top:14px;font-size:17px}
+.who .mut{color:var(--muted)}
+
+/* образование */
+.edu-g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;margin-top:16px;align-items:end}
+.edu-g .lead{margin-top:0}
+.edu-wrap{margin-top:36px;columns:2;column-gap:40px}
+.edu li{break-inside:avoid}
+.edu{list-style:none;border-top:1px solid var(--line)}
+.edu li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.45}
+.edu li i{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:3px}
+.edu li.main{font-weight:500}
+.edu li.main i{color:var(--accent)}
+.edu li span{display:block;color:var(--muted);font-size:14px;font-weight:300;margin-top:2px}
+.scans{}
+.scans .note{background:var(--panel);border-radius:20px;padding:22px 24px;font-size:15.5px;color:var(--muted)}
+.scans .note b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+.scan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.scan-grid a{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel);aspect-ratio:3/4}
+.scan-grid img{width:100%;height:100%;object-fit:cover}
+.scan-grid:empty{display:none}
+
+/* результаты */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.case{border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.case .im{position:relative;background:var(--panel);aspect-ratio:16/9}
+.case .im img{width:100%;height:100%;object-fit:cover}
+.case .im::before,.case .im::after{position:absolute;top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.88);border-radius:8px;padding:4px 8px}
+.case .im::before{content:"до";left:12px}
+.case .im::after{content:"после";right:12px;background:var(--accent)}
+.case .tx{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.case h3{font-weight:700;font-size:22px;letter-spacing:-.035em;line-height:1.1}
+.case h3 small{display:block;font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0;margin-top:6px}
+.case p{color:var(--muted);font-size:15.5px;margin-top:14px}
+.case .how{margin-top:auto;padding-top:16px;font-size:15px}
+.case .how b{font-weight:600}
+.cases-note{font-size:14px;color:var(--muted);margin-top:18px;max-width:720px}
+
+/* первая тренировка */
+.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:44px;align-items:start}
+.steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:18px;border:1px solid var(--line);border-radius:22px;padding:22px 24px}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--mono);font-size:13px;color:var(--accent);padding-top:5px}
+.steps h3{font-weight:600;font-size:19px;letter-spacing:-.02em}
+.steps p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.tr .ph{aspect-ratio:3/4;max-width:460px;margin-left:auto}
+.ways{margin-top:16px;background:var(--panel);border-radius:22px;padding:22px 24px}
+.ways h3{font-weight:600;font-size:17px}
+.ways ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:15.5px;color:var(--muted)}
+.ways li b{color:var(--ink);font-weight:500}
+.ways .fine{font-size:13.5px;color:var(--muted);margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+
+/* призыв */
+.cta{margin-top:110px;position:relative;overflow:hidden;padding:72px 0 80px;text-align:center}
+.cta::before{content:"";position:absolute;left:50%;bottom:-160px;width:min(1200px,120vw);height:560px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,106,0,.14),rgba(255,106,0,.04) 60%,transparent);pointer-events:none}
+.cta .h2{margin:0 auto}
+.cta p{color:var(--muted);font-size:18px;max-width:520px;margin:18px auto 0}
+.cta .btn{margin-top:32px}
+.cta .tg{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:14px}
+.cta .tg a{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+
+footer{border-top:1px solid var(--line);background:#fff}
+.ft{max-width:880px;margin:0 auto;padding:40px 24px 44px;text-align:center;font-size:13px;line-height:1.6;color:var(--muted)}
+.ft a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.ft p+p{margin-top:8px}
+
+/* появление */
+.in{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.in.seen{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .hero-g,.about,.who,.edu-g,.tr,.pos{grid-template-columns:minmax(0,1fr)}
+  .hero .ph,.tr .ph{margin-left:0;max-width:520px}
+  .who .ph{order:-1}
+  .cases{grid-template-columns:minmax(0,1fr)}
+  .case .im{aspect-ratio:2/1}
+  .edu-wrap{columns:1}
+  .edu-g{align-items:start}
+  .scan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sec{padding-top:90px}
+  .nav-links a.nl-h{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .nav{gap:12px;padding:9px 10px 9px 16px}
+  .logo{font-size:16px;gap:7px}.logo i{width:9px;height:9px;box-shadow:0 0 0 3px var(--accent-soft)}
+  .nav-links{gap:12px;font-size:13.5px}
+  .nav-links a:not(.btn){display:none}
+  .hero{padding-top:96px}
+  h1{font-size:clamp(34px,10.5vw,44px)}
+  .hero-sub{font-size:17px;margin-top:18px}
+  .hero-cta{margin-top:26px}
+  .hero-cta .btn{flex:1 1 100%}
+  .hero .ph{margin-top:32px;aspect-ratio:4/5}
+  .story{font-size:17px}
+  .facts{gap:10px}
+  .fact{padding:14px 12px 12px}
+  .fact span{font-size:13.5px}
+  .pos{padding:22px 20px 20px;gap:18px}
+  .checks li{font-size:15px}
+  .who .ph{max-width:none;aspect-ratio:4/3}
+  .edu li{grid-template-columns:52px 1fr;gap:12px;font-size:15px}
+  .case .tx{padding:18px 18px 22px}
+  .steps li{grid-template-columns:32px 1fr;gap:12px;padding:18px 18px}
+  .cta{margin-top:80px;padding:56px 0 64px}
+  .cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Навигация">
+  <a class="logo" href="../"><i></i>nik.youre</a>
+  <div class="nav-links">
+    <a href="#about">Кто я</a>
+    <a class="nl-h" href="#edu">Образование</a>
+    <a href="#cases">Результаты</a>
+    <a class="nl-h" href="#first">Тренировка</a>
+    <a class="btn btn-a btn-sm" href="https://t.me/Bio_robott" target="_blank" rel="noopener">Записаться</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <p class="kick"><b>У вас сертификат</b> · читать две минуты</p>
+      <h1>Привет, я&nbsp;Никита. <em>Это меня вам подарили)</em></h1>
+      <p class="hero-sub">Тренирую 6&nbsp;лет. Делаю тело, которое видно в&nbsp;зеркале: три тренировки в&nbsp;неделю, без жизни в&nbsp;зале и&nbsp;без запретов на&nbsp;нормальную еду.</p>
+      <div class="hero-cta">
+        <a class="btn btn-a btn-lg" href="https://t.me/Bio_robott" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 4.6 2.8 11.7l5.9 2 2.2 6.2 3.2-3.8 4.8 3.6z"/><path d="m8.7 13.7 12.5-9.1"/></svg>Записаться в Telegram</a>
+        <a class="btn btn-o btn-lg" href="#first">Что будет на тренировке</a>
+      </div>
+    </div>
+    <div class="ph"><img src="img/hero.jpg" alt="Никита Юрежев" width="960" height="1280" fetchpriority="high"><span class="tag">Никита Юрежев · тренер</span></div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2 class="h2 in">Кто я <em>и почему мне можно доверить тело</em></h2>
+    <div class="about">
+      <div class="story in">
+        <p><strong>Сам был толстым.</strong> Сначала похудел, и тут сюрприз: под жиром не&nbsp;оказалось никакого тела. Просто худой парень, на&nbsp;котором футболка висит как на&nbsp;вешалке.</p>
+        <p>Дальше были годы в&nbsp;зале, ошибки и&nbsp;программы «как у&nbsp;чемпионов». Только потом дошло, как набирать красиво и&nbsp;без упахивания.</p>
+        <p>Сейчас тренируюсь три раза в&nbsp;неделю, ем нормальную еду и&nbsp;в&nbsp;зале не&nbsp;живу. Всё, через что вы будете проходить, прошёл на&nbsp;себе, так что лекций про силу воли не&nbsp;будет.</p>
+      </div>
+      <div class="in">
+        <div class="ph" style="aspect-ratio:1/1"><img src="img/body.jpg" alt="Никита, фотосессия" width="960" height="904" loading="lazy"><span class="tag">Моё тело — главный аргумент</span></div>
+      </div>
+    </div>
+
+    <div class="facts in">
+      <div class="fact"><b>6 лет</b><span>тренирую людей</span></div>
+      <div class="fact"><b>3</b><span>тренировки в неделю, не больше</span></div>
+      <div class="fact"><b>0</b><span>запретов на нормальную еду</span></div>
+    </div>
+
+    <div class="pos in">
+      <div>
+        <h3>Социальный <em>бодибилдинг</em></h3>
+        <p>Так я называю свой подход. Заметное тело, которое не&nbsp;требует жить в&nbsp;зале и&nbsp;считать каждую гречинку. Три тренировки в&nbsp;неделю, остальное время вы живёте свою жизнь.</p>
+      </div>
+      <ul class="checks">
+        <li>Загонять до&nbsp;тошноты не&nbsp;буду. После тренировки вы спокойно поднимаетесь по&nbsp;лестнице, а&nbsp;не&nbsp;ползёте по&nbsp;ней.</li>
+        <li>На каждом этапе упор на&nbsp;одну-две мышцы, которые отстают. Так тело меняется заметно, а&nbsp;не&nbsp;«в&nbsp;целом стало получше».</li>
+        <li>Каждый подход записан. Веса, замеры и&nbsp;еда у&nbsp;меня в&nbsp;приложении, поэтому я&nbsp;вижу, где буксуем, и&nbsp;вовремя правлю план.</li>
+        <li>Не обещаю «минус 10&nbsp;кг за&nbsp;месяц». Обещаю, что каждая тренировка будет работать на&nbsp;вашу цель.</li>
+      </ul>
+    </div>
+
+    <div class="who in">
+      <div>
+        <h3>С кем я работаю</h3>
+        <p>Ко мне приходят, когда живот и&nbsp;бока не&nbsp;уходят, когда хочется вернуть форму после перерыва и&nbsp;когда год ходишь в&nbsp;зал, а&nbsp;в&nbsp;зеркале всё то&nbsp;же самое.</p>
+        <p class="mut">Сам сидел в&nbsp;офисе по&nbsp;12&nbsp;часов, так что тренировки встрою и&nbsp;в&nbsp;плотный график. Новички и&nbsp;те, кто давно не&nbsp;был в&nbsp;зале, со&nbsp;мной не&nbsp;теряются: технику ставлю с&nbsp;нуля и&nbsp;спокойно.</p>
+      </div>
+      <div class="ph"><img src="img/me2.jpg" alt="Никита" width="932" height="1280" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="edu">
+  <div class="wrap">
+    <h2 class="h2 in">Чему учился</h2>
+    <div class="edu-g">
+      <p class="lead in">Дипломы сами по&nbsp;себе никого не&nbsp;накачали, но&nbsp;знать, что тренер учился не&nbsp;по&nbsp;роликам, приятно. Главное&nbsp;— профпереподготовка в&nbsp;колледже Бена Вейдера, остальное&nbsp;— курсы по&nbsp;тому, с&nbsp;чем сталкиваюсь каждый день: спина, суставы, питание, состав тела.</p>
+      <aside class="scans in">
+        <div class="note"><b>Документы</b>Дипломы и сертификаты бумажные, лежат у родителей. Хотите посмотреть вживую&nbsp;— принесу на тренировку.</div>
+      </aside>
+    </div>
+    <div class="edu-wrap">
+      <ul class="edu in">
+        <li class="main"><i>2025</i><div>Колледж фитнеса и бодибилдинга им. Бена Вейдера<span>профессиональная переподготовка «Фитнес-тренер» и профкарта персонального тренера</span></div></li>
+        <li><i>2026</i><div>InBody Academy<span>программа тренировок по составу тела</span></div></li>
+        <li><i>2025</i><div>Современные методы оценки функционального состояния организма</div></li>
+        <li><i>2024</i><div>Реабилитационный фитнес при патологиях плечевого и коленного сустава</div></li>
+        <li><i>2024</i><div>Прикладная нутрициология: пищевое поведение, основы биохимии крови</div></li>
+        <li><i>2024</i><div>Методы коррекции избыточного веса, анализатор состава тела АВС-02 «МЕДАСС»</div></li>
+        <li><i>2023</i><div>Прикладная кинезиология, углублённый курс: мышечный дисбаланс</div></li>
+        <li><i>2022</i><div>Диетология, нутрициология и биохимия в фитнесе<span>В. С. Сударев</span></div></li>
+        <li><i>2022</i><div>Нутрициология, периодизация тренировок, кинезиология с элементами ЛФК, МФР</div></li>
+        <li><i>2022</i><div>Основы прикладной кинезиологии, кинезиотейпирования и биомеханики</div></li>
+        <li><i>2021</i><div>Дисфункции и проблемы поясничного отдела<span>А. Богатырев</span></div></li>
+        <li><i>2020</i><div>Функциональный тренинг и TRX, стретчинг и МФР<span>Е. Шаповалов</span></div></li>
+      </ul>
+    </div>
+    <!-- Сюда добавляются ФОТО настоящих дипломов: <a href="img/diplom_1.jpg" target="_blank"><img src="img/diplom_1.jpg" alt="Диплом ..." loading="lazy"></a>. Пока фото нет, сетка пустая и скрыта (.scan-grid:empty). Рисованные или воссозданные дипломы ставить нельзя. -->
+    <div class="scan-grid in"></div>
+  </div>
+</section>
+
+<section class="sec" id="cases">
+  <div class="wrap">
+    <h2 class="h2 in">Результаты ребят, <em>которых я веду</em></h2>
+    <p class="lead in">Без волшебства: еда, на&nbsp;которой тело правда меняется, три тренировки в&nbsp;неделю и&nbsp;прибавка в&nbsp;каждом подходе по&nbsp;плану.</p>
+    <div class="cases">
+      <article class="case in">
+        <div class="im"><img src="img/case1.jpg" alt="До и после: набор массы за 5 месяцев" width="1200" height="568" loading="lazy"></div>
+        <div class="tx">
+          <h3>Набор за 5 месяцев<small>слева старт, справа сейчас</small></h3>
+          <p>У худых обычно одна история: уверен, что ешь много, а&nbsp;по&nbsp;факту клюёшь как воробей и&nbsp;тренируешься наугад.</p>
+          <p class="how"><b>Что сделали:</b> сначала поставили еду, на&nbsp;которой правда растут. Дальше три тренировки в&nbsp;неделю, и&nbsp;каждую неделю чуть больше веса или повторов.</p>
+        </div>
+      </article>
+      <article class="case in">
+        <div class="im"><img src="img/case2.jpg" alt="До и после: 2,5 месяца, уже тренированный" width="1200" height="381" loading="lazy"></div>
+        <div class="tx">
+          <h3>2,5 месяца<small>пришёл не новичком</small></h3>
+          <p>Самое обидное состояние в&nbsp;зале: ходишь стабильно, стараешься, а&nbsp;в&nbsp;зеркале тот&nbsp;же человек, что и&nbsp;год назад.</p>
+          <p class="how"><b>Что сделали:</b> выкинули из&nbsp;программы лишнее, упор на&nbsp;одну-две мышцы и&nbsp;записывали каждый подход. Без записей прогресс превращается в&nbsp;гадание на&nbsp;кофейной гуще.</p>
+        </div>
+      </article>
+      <article class="case in">
+        <div class="im"><img src="img/case3.jpg" alt="До и после: сброс жира" width="1200" height="480" loading="lazy"></div>
+        <div class="tx">
+          <h3>Живот ушёл<small>а не «подсдулся»</small></h3>
+          <p>Без голодовок и&nbsp;гречки на&nbsp;воде. Худеют от&nbsp;дефицита калорий, а&nbsp;красивым тело делают мышцы: без тренировок просто станешь маленьким и&nbsp;мягким.</p>
+          <p class="how"><b>Что сделали:</b> нормальная еда в&nbsp;нужном количестве и&nbsp;три тренировки в&nbsp;неделю.</p>
+        </div>
+      </article>
+    </div>
+    <p class="cases-note in">Фото публикую с&nbsp;согласия ребят, лица не&nbsp;показываю. Сроки у&nbsp;всех разные: зависят от&nbsp;старта, еды и&nbsp;того, как часто вы на&nbsp;самом деле доходите до&nbsp;зала.</p>
+  </div>
+</section>
+
+<section class="sec" id="first">
+  <div class="wrap">
+    <h2 class="h2 in">Что будет <em>на первой тренировке</em></h2>
+    <p class="lead in">Это не&nbsp;экзамен и&nbsp;не&nbsp;«пробное занятие до&nbsp;седьмого пота». Час, после которого вы понимаете, что делать с&nbsp;телом и&nbsp;сколько это займёт.</p>
+    <div class="tr">
+      <div class="in">
+        <ol class="steps">
+          <li><div><h3>Разберём цель</h3><p>Что хотите видеть в&nbsp;зеркале и&nbsp;что мешало раньше. Без анкеты на&nbsp;сорок вопросов, просто поговорим.</p></div></li>
+          <li><div><h3>Посмотрю технику и&nbsp;что отстаёт</h3><p>Это видно за&nbsp;пару упражнений. Тут&nbsp;же поправлю, чтобы спина и&nbsp;колени потом о&nbsp;себе не&nbsp;напоминали.</p></div></li>
+          <li><div><h3>Потренируемся и&nbsp;скажу честно, сколько уйдёт времени</h3><p>Нагрузка под ваш уровень. В&nbsp;конце&nbsp;— план: что делать дальше, в&nbsp;зале со&nbsp;мной или онлайн-ведение со&nbsp;мной, где я&nbsp;так&nbsp;же веду вас по&nbsp;плану в&nbsp;своём приложении.</p></div></li>
+        </ol>
+        <div class="ways">
+          <h3>Как потратить сертификат</h3>
+          <ul>
+            <li><b>Персональная тренировка</b> в&nbsp;клубе DDX «Технопарк», Москва. Остаток номинала уходит в&nbsp;ваш пакет, если решите продолжить.</li>
+            <li><b>Или неделя онлайн-ведения со&nbsp;мной:</b> план под вас, разбор техники по&nbsp;видео, я&nbsp;на&nbsp;связи в&nbsp;чате. Подходит, если вы не&nbsp;в&nbsp;Москве.</li>
+          </ul>
+          <p class="fine">С собой: форма, кроссовки, вода. Вход в&nbsp;клуб DDX оплачивается отдельно, на&nbsp;кассе клуба. Сертификат действует по&nbsp;записи до&nbsp;даты, указанной на&nbsp;карточке.</p>
+        </div>
+      </div>
+      <div class="ph in"><img src="img/gym.jpg" alt="Никита в зале" width="959" height="1280" loading="lazy"><span class="tag">DDX «Технопарк»</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 class="h2 in">Записаться <em>проще, чем кажется</em></h2>
+    <p class="in">Напишите мне в&nbsp;Telegram «сертификат» и&nbsp;номер с&nbsp;карточки. Предложу два-три времени, выберете удобное.</p>
+    <a class="btn btn-a btn-lg in" href="https://t.me/Bio_robott" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 4.6 2.8 11.7l5.9 2 2.2 6.2 3.2-3.8 4.8 3.6z"/><path d="m8.7 13.7 12.5-9.1"/></svg>Написать Никите в Telegram</a>
+    <p class="tg in">@Bio_robott · или по телефону <a href="tel:+79035332114">+7 903 533-21-14</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="ft">
+    <p>ИП Юрежев Никита Иванович · ОГРНИП 325632700069485 · ИНН 637701887251 · 446660, Самарская обл., Борский р-н, с. Борское, ул. Советская, д. 11</p>
+    <p><a href="../oferta.html">Договор-оферта</a> · <a href="../policy.html">Политика обработки персональных данных</a> · <a href="../">Услуги и цены</a></p>
+  </div>
+</footer>
+
+<script>
+(()=>{
+  const els=[...document.querySelectorAll('.in')];
+  if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('seen'));return}
+  const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(e=>io.observe(e));
+})();
+</script>
+</body>
+</html>
